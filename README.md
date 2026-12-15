@@ -12,13 +12,13 @@ Public OnPrem release packages and download links.
 
 | App Version | BC Version | Package | Date |
 |---|---|---|---|
-| 28.5.497 | BC 28.5 | [Download](https://github.com/1vision365/releases/raw/main/downloads/bc28/28.5/1Vision365-OnPrem-Apps-BC28.5-28.5.497.zip) | 20/11/2026 |
+| 28.5.501 | BC 28.5 | [Download](https://github.com/1vision365/releases/raw/main/downloads/bc28/28.5/1Vision365-OnPrem-Apps-BC28.5-28.5.501.zip) | 15/12/2026 |
 
-# Release notes 28.5.497
+# Release notes 28.5.501
 
 BC version: **28.5**
 
-[Original GitHub release](https://github.com/1vision365/1vision-appsource/releases/tag/28.5.497)
+[Original GitHub release](https://github.com/1vision365/1vision-appsource/releases/tag/28.5.501)
 
 ## Major changes
 
@@ -26,9 +26,7 @@ _No major changes._
 
 ## Minor changes
 
-* ci: pin AL Runner install script to ALRUNNER_VERSION tag by @1vision365-sharpcoder[bot] in https://github.com/1vision365/1vision-appsource/pull/309
-* feat(iot2printvis): idle time unit of measure per cost center by @1Vision365-PeterTijsma in https://github.com/1vision365/1vision-appsource/pull/313
-* @1vision365-sharpcoder[bot] made their first contribution in https://github.com/1vision365/1vision-appsource/pull/309
+* feat(iot2printvis): No Idle Time flag per tile unit (Cleanline) (#315) by @1vision365-neo[bot] in https://github.com/1vision365/1vision-appsource/pull/316
 
 
 
